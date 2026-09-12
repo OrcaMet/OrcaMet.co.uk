@@ -1,0 +1,83 @@
+{
+  "name": "Example Bay (synthetic demo venue)",
+  "crs": "metres",
+  "confidence": "moderate",
+
+  "_comment": [
+    "Synthetic venue used to exercise the generator. Coordinates are local",
+    "metres, x = east, y = north. Swap crs to 'latlon' and use [lon, lat]",
+    "pairs for a real venue traced off a chart.",
+    "Exercises every feature: two headlands flanking a 350 m gap give a gap",
+    "jet in N/S-ish winds; Mid Island throws a long wake with a convergence",
+    "line behind it; Lee Knoll sits directly downwind of Mid Island in N",
+    "winds so its own shadow is shielded; Shore Trees is porous and sheltes",
+    "far less than a cliff of the same height; Low Spit is below the height",
+    "cutoff and is skipped."
+  ],
+
+  "area_of_interest": [
+    [-2600, 2300], [3200, 2300], [3200, -2600], [-2600, -2600]
+  ],
+
+  "basemap": [
+    {
+      "type": "land",
+      "name": "North shore",
+      "polygon": [[-4000, 3400], [4000, 3400], [4000, 2600],
+                  [1200, 2600], [-1200, 2600], [-4000, 2600]]
+    },
+    {
+      "type": "land",
+      "name": "South shore",
+      "polygon": [[-4000, -3400], [4000, -3400], [4000, -2900], [-4000, -2900]]
+    }
+  ],
+
+  "obstacles": [
+    {
+      "name": "West Head",
+      "height_m": 62,
+      "type": "cliff",
+      "polygon": [[-1800, 2600], [-900, 2600], [-450, 1900],
+                  [-1000, 1500], [-1750, 1800]]
+    },
+    {
+      "name": "East Head",
+      "height_m": 48,
+      "type": "cliff",
+      "polygon": [[-100, 2600], [1050, 2600], [1200, 1850],
+                  [550, 1550], [-50, 1950]]
+    },
+    {
+      "name": "Mid Island",
+      "height_m": 85,
+      "type": "hill",
+      "polygon": [[-500, -200], [400, -100], [650, -700],
+                  [100, -1100], [-550, -800]]
+    },
+    {
+      "name": "Lee Knoll",
+      "height_m": 40,
+      "type": "hill",
+      "polygon": [[-350, -1700], [250, -1650], [300, -2100], [-300, -2150]]
+    },
+    {
+      "name": "Shore Trees",
+      "height_m": 22,
+      "type": "treeline",
+      "polygon": [[-3400, 2600], [-2200, 2600], [-2200, 2380], [-3400, 2380]]
+    },
+    {
+      "name": "South Bluff",
+      "height_m": 35,
+      "type": "cliff",
+      "polygon": [[1800, -2900], [2900, -2900], [3000, -2250], [1900, -2300]]
+    },
+    {
+      "name": "Low Spit",
+      "height_m": 2,
+      "type": "hill",
+      "polygon": [[-3200, -1200], [-2600, -1150], [-2650, -1500], [-3250, -1500]]
+    }
+  ]
+}
