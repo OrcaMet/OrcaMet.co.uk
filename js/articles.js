@@ -140,6 +140,8 @@ function renderArticleBoxes(articles, reset = true) {
     img.width = 372;
     img.height = 233;
     img.alt = article.title;
+    img.loading = "lazy";
+    img.decoding = "async";
     coverDiv.appendChild(img);
 
     const contentDiv = document.createElement("div");
